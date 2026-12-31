@@ -1,0 +1,10 @@
+{
+  "name": "Skyline Rush",
+  "short_name": "Skyline Rush",
+  "description": "Sprint up narrowing steel girders, jump rolling barrels, and beat your high score.",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "theme_color": "#1e2d44",
+  "background_color": "#1e2d44",
+  "start_url": "/"
+}

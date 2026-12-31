@@ -1,0 +1,6 @@
+{
+  "name": "Skyline Rush",
+  "description": "A fast-paced 3D vertical platform runner where you sprint up narrowing steel girders, leap over rolling barrels, dodge barricades, and chase your high score.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
